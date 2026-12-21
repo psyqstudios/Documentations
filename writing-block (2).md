@@ -1,6 +1,6 @@
 SOFTWARE DISCLAIMER
 
-Product: [APPLICATION NAME]
+Product: Psyq Motion Studio
 Developer: PSYQ Studios
 Last Updated: December 21, 2026
 
