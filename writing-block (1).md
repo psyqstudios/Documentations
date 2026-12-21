@@ -1,6 +1,6 @@
 COPYRIGHT NOTICE
 
-Product: [APPLICATION NAME]
+Product: PSYQ Asset Studio
 Developer: PSYQ Studios
 Copyright Year: 2026
 
